@@ -1,0 +1,11 @@
+[BAD] expected=['CENTRE'] got='Sentire'
+[OK ] expected=['FRIEND'] got='Friend'
+[OK ] expected=['CHAIN'] got='Chain'
+[OK ] expected=['CLOSE'] got='CLOSE'
+[OK ] expected=['MARKET'] got='MARKET'
+[OK ] expected=['EXTRA'] got='EXTRA'
+[OK ] expected=['MOBI'] got='mobi'
+[OK ] expected=['COTTAGE'] got='COTTAGE'
+[BAD] expected=['zula'] got='/u/a'
+OCR accuracy: 28/30 = 93.3%
+VALIDATION PASS

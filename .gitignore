@@ -1,0 +1,18 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+out/
+*.pftrace
+*.log
+.DS_Store
+
+# downloadable model weights / caches (fetched by setup scripts)
+diffdock/workdir/
+*.ckpt
+*.pt
+vllm-nemotron/data/
+vllm-nemotron/logs/
+*.safetensors

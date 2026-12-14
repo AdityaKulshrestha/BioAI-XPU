@@ -1,0 +1,17 @@
+# Install torch first: uv pip install torch --index-url https://download.pytorch.org/whl/xpu
+e3nn==0.5.1
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.13.1
+scikit-learn==1.5.2
+rdkit==2026.9.2
+torch-geometric==2.8.1
+fair-esm==2.0.0
+biopython==1.88
+prody==2.6.1
+pyyaml
+networkx
+opt_einsum
+tqdm
+requests
+pybind11

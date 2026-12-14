@@ -1,0 +1,4 @@
+query: How is AI improving robots? [0.5808, 0.0271, 0.0687]
+query: What is the capital of France? [-0.022, 0.5242, 0.0106]
+dim=2048 norms in [1.0000,1.0000]
+VALIDATION PASS
